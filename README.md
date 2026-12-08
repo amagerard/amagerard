@@ -14,8 +14,7 @@ Postfixadmin, an open source, web based interface (new with nginx) for managing 
 
 Freeradius 3.2.11 is an authentication server with  mysql, ldap or Samba Active Directory.  
 [Go to Freeradius](../../../Freeradius/wiki/Home)  
-Further changes will be implemented with RedHat 10.  
- 
+
 Wikijs, the most powerful and extensible open source Wiki software.  
 Markdown is a lightweight markup language with plain text formatting syntax.  
 It's the de-facto syntax for writing documentation on major code repositories such as GitHub. 
